@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Geist", "Inter", sans-serif;
+
+  --color-sv-bg: #0B1121;
+  --color-sv-surface: #131C31;
+  --color-sv-elevated: #1A2744;
+  --color-sv-highlight: #1E3055;
+  --color-sv-accent: #00B4D8;
+  --color-sv-accent2: #8B5CF6;
+  --color-sv-accent3: #06D6A0;
+  --color-sv-text: #F1F5F9;
+  --color-sv-text2: #94A3B8;
+  --color-sv-text3: #64748B;
+  --color-sv-success: #22C55E;
+  --color-sv-error: #EF4444;
+  --color-sv-warning: #F59E0B;
+  --color-sv-border: rgba(148, 163, 184, 0.08);
+  --color-sv-border2: rgba(0, 180, 216, 0.3);
+  --color-sv-glass: rgba(19, 28, 49, 0.75);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Geist", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #0B1121;
+  color: #F1F5F9;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.25);
+}
+
+::selection {
+  background: rgba(0, 180, 216, 0.3);
+  color: #F1F5F9;
+}
